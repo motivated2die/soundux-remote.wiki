@@ -1,4 +1,4 @@
-## 🚀 QUICK START 🚀 installation guide and optimal settings
+## QUICK START installation guide and optimal settings
 ### PC App Installation
 1. **DOWNLOAD**: get the newest .exe from the [Releases](https://github.com/motivated2die/soundux-remote/releases) page
 2. **INSTALL**: choose default full install and keep "Install VBCable (recommended)" checked
