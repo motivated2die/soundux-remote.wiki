@@ -1,0 +1,1 @@
+Got issues or suggestions for this wiki? Feel free to contact me via discord @motivated2die :)
