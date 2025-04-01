@@ -1,8 +1,6 @@
 # Welcome to the SOUNDUX REMOTE Wiki 🎮
 Here you will find a full setup guide for **Soundux** and the **Soundux Remote**, fixes for audio issues, a full feature description of the app and other helpful resources!
 
-Click here for the following resources:
-
 ### [QUICK START 🚀](https://github.com/motivated2die/soundux-remote/wiki/QUICK-START-%F0%9F%9A%80) 
 and best settings to get you setup and running
 
