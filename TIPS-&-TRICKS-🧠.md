@@ -3,7 +3,7 @@
 2. **DISABLE DISCORD KRISP**: disable [krisp](https://support.discord.com/hc/en-us/articles/360040843952-Krisp-FAQ) or noise suppression in discord to noticeable improve audio output 
 
 ## Import and Export Settings 📤
-1. **DESKTOP**: press WIN + R > type %appdata% > open the Soundux folder and save the "config.json"
+1. **DESKTOP**: press `WIN + R` > type `%appdata%` > open the Soundux folder and save the "config.json"
 2. **MOBILE**: on Soundux Remote press on the top right settings cog and select "Export Layout" to save your precious creation
 
 ## Resources 🌐
