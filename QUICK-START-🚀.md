@@ -7,7 +7,7 @@
 ### PC App Setup 
 3. **OUTPUT DEVICE**: choose CABLE Input from the dropdown
 4. **SET-UP NOW**: if prompted with "detected a misconfiguration", select "set-up now" and choose your default mic
-> If this step fails, look up the manual mic setup section below
+> If this step fails, look up the [manual mic setup](https://github.com/motivated2die/soundux-remote/wiki/TROUBLESHOOTING-%F0%9F%A4%94#-manual-microphone-setup--verify-microphone-setup) section 
 5. **ADD TAB**: Click on "add tab" and select a folder with sound files (repeat for every tab you want)
 6. **SETTINGS**: Open "settings" and choose "mute microphone during playback"
 7. **HOTKEY**: choose the same button you use in-game to talk ✅
