@@ -1,4 +1,4 @@
-# Welcome to the Soundux Remote wiki 🎮
+# Welcome to the SOUNDUX REMOTE Wiki 🎮
 Here you will find a full setup guide for **Soundux** and the **Soundux Remote**, fixes for audio issues, a full feature description of the app and other helpful resources!
 
 Click here for the following resources:
