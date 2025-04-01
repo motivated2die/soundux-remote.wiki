@@ -16,7 +16,7 @@
 8. **GAME MIC**: In a game/discord, choose "CABLE Output" as your microphone (now plays your mic and sounds)
 9. _**OPTIONAL**: If your game supports double keybinds, set an unused F-Key (e.g. F7) as second push-to-talk button and select that for step 7_
 
-### Soundux Remote App Installation
+### Mobile App Installation
 10. **DESKTOP**: right-click on the Soundux taskbar icon (bottom right of taskbar under [ᐱ] )
 11. **PHONE BROWSER**: on your phone's browser, visit the IP shown for "Use Remote" (e.g. 192.168.178.36:8080)
 12. **Enter PIN**: on the Soundux Remote login screen, enter the "Remote PIN" from the taskbar icon
