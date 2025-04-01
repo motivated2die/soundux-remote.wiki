@@ -15,5 +15,3 @@ full description of what's on offer
 
 ## Contribute 🏗️
 Sadly I don't have the time right now to actively manage this project, contributions or pull requests. If you encounter issues or have feature ideas, feel free to contact me on Discord via @motivated2die. I cannot guarantee I'll answer to every message, but they will all be read! :)
-
-
