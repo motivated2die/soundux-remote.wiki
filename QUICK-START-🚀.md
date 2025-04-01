@@ -27,8 +27,4 @@ Let yourself be guided through the remote by clicking the top right tutorial but
  
 ***
 
-
-### Tips and Tricks
-1. **SOUNDS**: find tons of quick to download soundboard sounds on https://soundbuttonsworld.com or https://www.myinstants.com
-2. **CUT AUDIO**: quickly cut audio files locally through https://audiocutter.online
-3. **USE F-KEY**: using an F-Keys as _secondary_ push-to-talk button in game and Soundux desktop (step 7) avoids unwanted inputs when triggering the soundboard in other apps
+Check out [SOUNDUX FEATURES 📱](https://github.com/motivated2die/soundux-remote/wiki/SOUNDUX-FEATURES-%F0%9F%93%B1) or [TROUBLESHOOTING 🤔](https://github.com/motivated2die/soundux-remote/wiki/TROUBLESHOOTING-%F0%9F%A4%94)
