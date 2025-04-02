@@ -7,10 +7,14 @@ If automatic device configuration fails, do the following:
 5. make sure your primary microphone, "CABLE Output" and "CABLE Input" (Sounds > Playback tab) are all at full level and unmuted in the "Levels" tab
 6. play a soundboard sound OR speak while one the "Recording" tab ➤ both should cause green output lines for the "CABLE Output" device
 
+\___________________
+
 ### Discord no audio / bad audio quality
 1. **NO AUDIO**: make sure that "CABLE Output" is selected as the Discord microphone and the soundboard volume is high enough
 2. **BAD QUALITY**: if output quality is bad, "krisp" and/or noise cancelling is likely turned on. Disable it
 3. **OPTIONAL**: if necessary, use a third party tool (Steel Series Sonar, NVIDIA RTX voice) on your main mic for audio enhancement and then feed the resulting audio into "CABLE Input" (see step 4 above)
+
+\___________________
 
 ### Mobile phone screen wake lock
 1. wake lock can be enabled in the mobile app settings or by clicking on the eye icon
