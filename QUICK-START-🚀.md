@@ -5,6 +5,8 @@
 3. **STARTUP**: open the application ✅
 
 ### PC App Setup 
+additional [video guide](https://soundux.rocks/download) can be found here
+
 3. **OUTPUT DEVICE**: choose "CABLE Input" from the dropdown
 4. **SET-UP NOW**: if prompted with "detected a misconfiguration", select "set-up now", choose your default mic and confirm
 > If this step fails, look up the [manual mic setup](https://github.com/motivated2die/soundux-remote/wiki/TROUBLESHOOTING-%F0%9F%A4%94#-manual-microphone-setup--verify-microphone-setup) section 
@@ -17,7 +19,7 @@
 9. _**OPTIONAL**: If your game supports double keybinds, set an unused F-Key (e.g. F7) as second push-to-talk button and select that for step 7_ ✅
 
 ### Mobile App Installation
-10. **DESKTOP**: right-click on the Soundux taskbar icon (bottom right of taskbar under [ᐱ] )
+10. **DESKTOP**: right-click on the Soundux taskbar icon (bottom right of Windows taskbar ᐱ )
 11. **PHONE BROWSER**: on your phone's browser, visit the IP shown for "Use Remote" (e.g. 192.168.178.36:8080)
 12. **Enter PIN**: on the Soundux Remote login screen, enter the "Remote PIN" from the taskbar icon
 13. **APP ICON**: optionally, for easy access use your browser's "Add to Home Screen" feature ✅
