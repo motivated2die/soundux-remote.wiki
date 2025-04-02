@@ -4,6 +4,8 @@
 2. **INSTALL**: choose default full install and keep "Install VBCable (recommended)" checked
 3. **STARTUP**: open the application ✅
 
+\___________________
+
 ### PC App Setup 
 additional [video guide](https://soundux.rocks/download) can be found here
 
@@ -14,9 +16,13 @@ additional [video guide](https://soundux.rocks/download) can be found here
 6. **SETTINGS**: Open "settings" and choose "mute microphone during playback"
 7. **HOTKEY**: choose the same button you use in-game to talk ✅
 
+\___________________
+
 ### Game/Discord Setup
 8. **GAME MIC**: In a game/discord, choose "CABLE Output" as your microphone (now plays your mic and sounds)
 9. _**OPTIONAL**: If your game supports double keybinds, set an unused F-Key (e.g. F7) as second push-to-talk button and select that for step 7_ ✅
+
+\___________________
 
 ### Mobile App Installation
 10. **DESKTOP**: right-click on the Soundux taskbar icon (bottom right of Windows taskbar ᐱ )
@@ -24,9 +30,10 @@ additional [video guide](https://soundux.rocks/download) can be found here
 12. **Enter PIN**: on the Soundux Remote login screen, enter the "Remote PIN" from the taskbar icon
 13. **APP ICON**: optionally, for easy access use your browser's "Add to Home Screen" feature ✅
 
+\___________________
+
 ### Done 🎉
 Let yourself be guided through the remote by clicking the top right tutorial button (or access it through the top right settings cog)
- 
-***
 
-Check out [SOUNDUX FEATURES 📱](https://github.com/motivated2die/soundux-remote/wiki/SOUNDUX-FEATURES-%F0%9F%93%B1) or [TROUBLESHOOTING 🤔](https://github.com/motivated2die/soundux-remote/wiki/TROUBLESHOOTING-%F0%9F%A4%94)
+
+Also check out [SOUNDUX FEATURES 📱](https://github.com/motivated2die/soundux-remote/wiki/SOUNDUX-FEATURES-%F0%9F%93%B1) or [TROUBLESHOOTING 🤔](https://github.com/motivated2die/soundux-remote/wiki/TROUBLESHOOTING-%F0%9F%A4%94)
