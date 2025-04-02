@@ -12,7 +12,7 @@
 6. **SETTINGS**: Open "settings" and choose "mute microphone during playback"
 7. **HOTKEY**: choose the same button you use in-game to talk ✅
 
-### Game/App/Discord Setup
+### Game/Discord Setup
 8. **GAME MIC**: In a game/discord, choose "CABLE Output" as your microphone (now plays your mic and sounds)
 9. _**OPTIONAL**: If your game supports double keybinds, set an unused F-Key (e.g. F7) as second push-to-talk button and select that for step 7_ ✅
 
