@@ -4,7 +4,7 @@ Here you will find a full setup guide for **Soundux** and the **Soundux Remote**
 ### [QUICK START 🚀](https://github.com/motivated2die/soundux-remote/wiki/QUICK-START-%F0%9F%9A%80) 
 and best settings to get you setup and running
 
-### [TIPS & TRICKS 🧠](https://github.com/motivated2die/soundux-remote/wiki/TIPS-and-TRICKS-%F0%9F%A7%A0)
+### [TIPS & TRICKS 🧠](https://github.com/motivated2die/soundux-remote/wiki/TIPS-&-TRICKS-%F0%9F%A7%A0)
 settings import/export and helpful resources for sound downloads
 
 ### [TROUBLESHOOTING 🤔](https://github.com/motivated2die/soundux-remote/wiki/TROUBLESHOOTING-%F0%9F%A4%94)
